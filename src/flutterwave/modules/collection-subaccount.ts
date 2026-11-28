@@ -28,7 +28,7 @@ export class CollectionSubaccount {
     );
   }
 
-  public async update(
+  public async update(  
     id: string, params: {
       split_value: number;
       account_number?: string;
